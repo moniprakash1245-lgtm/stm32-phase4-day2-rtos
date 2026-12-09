@@ -1,0 +1,9 @@
+../Core/Src/main.c:69:13:UART_Print	16	static
+../Core/Src/main.c:73:17:Read_Pot_Raw	16	static
+../Core/Src/main.c:82:13:Run_Blocking_Alarm	16	static
+../Core/Src/main.c:101:5:main	32	static
+../Core/Src/main.c:181:6:SystemClock_Config	88	static
+../Core/Src/main.c:228:13:MX_ADC1_Init	24	static
+../Core/Src/main.c:280:13:MX_USART2_UART_Init	8	static
+../Core/Src/main.c:313:13:MX_GPIO_Init	48	static
+../Core/Src/main.c:365:6:Error_Handler	4	static,ignoring_inline_asm
